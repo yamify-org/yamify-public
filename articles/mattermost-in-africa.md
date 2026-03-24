@@ -33,8 +33,7 @@ Many teams need local control for compliance, security, and performance. Hosting
 3. Invite your team and configure workspaces.
 
 ## Useful links
-- Mattermost blog: https://mattermost.com/blog/
-- Yamify hosting: https://www.yamify.co
+- Yamify Mattermost hosting: https://www.yamify.co/products/mattermost
 
 ## Want to collaborate
 We publish regional hosting guides to help teams adopt Mattermost in Africa. Contact: contact@yamify.co

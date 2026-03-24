@@ -32,8 +32,7 @@ Many teams want faster response times and local control. Hosting in-region reduc
 3. Configure email credentials and launch.
 
 ## Useful links
-- AgentMail site: https://agentmail.io/
-- Yamify hosting: https://www.yamify.co
+- Yamify AgentMail page: https://www.yamify.co/products/agentmail
 
 ## Want to collaborate
 We are building Africa-first guides for AI agent tooling. Contact: contact@yamify.co

@@ -34,7 +34,6 @@ Many African teams serve users across the continent with varying connectivity an
 3. Launch, configure, and connect your data sources.
 
 ## Useful links
-- OpenClaw project: https://github.com/openclaw/openclaw
 - Yamify OpenClaw hub: https://www.yamify.co/products/openclaw
 
 ## Want to collaborate

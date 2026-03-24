@@ -34,7 +34,6 @@ Local traffic and data residency can be critical for startups and enterprises ac
 3. Configure auth and storage for your app.
 
 ## Useful links
-- Supabase blog: https://supabase.com/blog
 - Yamify Supabase hosting: https://www.yamify.co/products/supabase
 
 ## Want to collaborate

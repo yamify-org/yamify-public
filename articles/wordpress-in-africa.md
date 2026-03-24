@@ -34,8 +34,7 @@ Local audiences benefit from lower latency and more reliable delivery. Hosting i
 3. Launch and configure your site.
 
 ## Useful links
-- WordPress news: https://wordpress.org/news/
-- Yamify hosting: https://www.yamify.co
+- Yamify WordPress hosting: https://www.yamify.co/products/wordpress
 
 ## Want to collaborate
 We are building a regional WordPress hosting guide for African creators and teams. Contact: contact@yamify.co

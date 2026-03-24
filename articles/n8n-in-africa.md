@@ -34,7 +34,6 @@ Workflows often depend on latency-sensitive integrations and local data handling
 3. Connect your apps and activate workflows.
 
 ## Useful links
-- n8n blog: https://n8n.io/blog/
 - Yamify n8n hosting: https://www.yamify.co/products/n8n
 
 ## Want to collaborate

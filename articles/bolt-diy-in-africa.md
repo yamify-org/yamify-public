@@ -32,8 +32,7 @@ Local hosting improves responsiveness and helps teams avoid dependency on distan
 3. Deploy and connect your app.
 
 ## Useful links
-- bolt.diy source: https://github.com/stackblitz-labs/bolt.diy
-- Yamify hosting: https://www.yamify.co
+- Yamify bolt.diy page: https://www.yamify.co/products/bolt
 
 ## Want to collaborate
 We are open to co-authored content or tutorials for Africa-based builders. Contact: contact@yamify.co
