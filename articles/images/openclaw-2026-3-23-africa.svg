@@ -1,0 +1,33 @@
+<svg width="1400" height="720" viewBox="0 0 1400 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1400" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D0D0D"/>
+      <stop offset="1" stop-color="#1C1C1C"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F4D68D"/>
+      <stop offset="1" stop-color="#DDA23A"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1400" height="720" fill="url(#bg)"/>
+  <circle cx="1160" cy="150" r="90" fill="url(#gold)" filter="url(#glow)" opacity="0.9"/>
+  <circle cx="260" cy="610" r="120" stroke="#2B2B2B" stroke-width="2"/>
+  <circle cx="260" cy="610" r="70" stroke="#3A3A3A" stroke-width="1"/>
+  <rect x="120" y="140" width="900" height="440" rx="32" fill="#141414" stroke="#2A2A2A"/>
+  <rect x="170" y="200" width="680" height="10" rx="5" fill="#2A2A2A"/>
+  <rect x="170" y="230" width="560" height="10" rx="5" fill="#2A2A2A"/>
+  <rect x="170" y="260" width="620" height="10" rx="5" fill="#2A2A2A"/>
+  <text x="170" y="330" fill="#F5F5F5" font-family="'Commissioner', 'Inter', Arial, sans-serif" font-size="40" font-weight="700">OpenClaw 2026.3.23</text>
+  <text x="170" y="380" fill="#C8C8C8" font-family="'PT Mono', 'SFMono-Regular', monospace" font-size="18">Africa‑first release notes and deployment guide</text>
+  <text x="170" y="450" fill="#F4D68D" font-family="'Commissioner', 'Inter', Arial, sans-serif" font-size="22" font-weight="600">Now on Yamify</text>
+  <rect x="170" y="485" width="210" height="46" rx="23" fill="url(#gold)"/>
+  <text x="205" y="515" fill="#0D0D0D" font-family="'PT Mono', 'SFMono-Regular', monospace" font-size="14" font-weight="700">Launch OpenClaw</text>
+  <text x="1060" y="650" fill="#8B8B8B" font-family="'PT Mono', 'SFMono-Regular', monospace" font-size="12">yamify.co</text>
+</svg>
